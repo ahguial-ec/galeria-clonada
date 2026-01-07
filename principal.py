@@ -20,6 +20,12 @@ def comprueba_fondo():
 
 DOCUMENTOS = ["doc", "docx"]
 
+def usuario():
+    pass
+
+def password():
+    pass
+
 # Extensiones permitidas
 ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg"}
 
