@@ -15,6 +15,12 @@ UPLOAD_FOLDER = "static/fondos"
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
 
+def usuario():
+    pass
+
+def password():
+    pass
+
 # Extensiones permitidas
 ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg"}
 
