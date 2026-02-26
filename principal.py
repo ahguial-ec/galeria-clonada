@@ -15,9 +15,6 @@ UPLOAD_FOLDER = "static/fondos"
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
 
-def comprueba_fondo():
-    pass
-
 DOCUMENTOS = ["doc", "docx"]
 
 def usuario():
